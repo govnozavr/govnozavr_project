@@ -1,0 +1,7 @@
+﻿COMMAND: D:\Projects\ScreenRecorder\tools\audio-bridge.exe list-displays
+EXIT_CODE: 0
+--- STDOUT ---
+0	\\.\DISPLAY1	0	0	1920	1080
+
+--- STDERR ---
+

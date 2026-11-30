@@ -1,0 +1,58 @@
+﻿SCREENRECORDER AUDIO/VIDEO DIAGNOSTICS
+Created: 2026-11-30T17:23:54.1085335+03:00
+ProjectRoot: D:\Projects\ScreenRecorder
+RecordingDirectory: C:\Users\SnowLeopard\Videos\ScreenRecorder
+Recording: C:\Users\SnowLeopard\Videos\ScreenRecorder\Recording_20261130_170607.mp4
+RecordingSizeBytes: 8615478
+RecordingLastWrite: 2026-11-30T17:23:25.7235026+03:00
+FFmpeg: D:\Projects\ScreenRecorder\tools\ffmpeg.exe
+PowerShell: 5.1.26100.7705
+
+SIDECAR_FOUND: C:\Users\SnowLeopard\Videos\ScreenRecorder\Recording_20261130_170607.mp4.ffmpeg-command.txt
+SIDECAR_FOUND: C:\Users\SnowLeopard\Videos\ScreenRecorder\Recording_20261130_170607.mp4.ffmpeg.log
+
+COMMAND SUMMARY
+Capture backend: gdigrab (GDI)
+Target: CaptureTarget[entireDesktop=false, x=187, y=83, width=1032, height=810, ddagrabOutputIndex=-1, ddagrabOffsetX=0, ddagrabOffsetY=0]
+-i
+\\.\pipe\ScreenRecorder_a1a034ca8783421d92eabafa060da333
+Contains_MPEGTS: False
+Contains_Matroska: False
+Contains_AudioPipe: False
+Contains_AudioMap: False
+Contains_Ddagrab: True
+Contains_Gdigrab: True
+AudioVolumeProbeExitCode: 0
+VideoTimestampProbeExitCode: 0
+
+SOURCE INVENTORY
+ect\build.gradle
+ect\gradlew
+ect\gradlew.bat
+ect\README.md
+ect\settings.gradle
+ect\THIRD_PARTY.md
+ect\audio-bridge\AudioBridge.csproj
+ect\audio-bridge\DxgiDisplayEnumerator.cs
+ect\audio-bridge\Program.cs
+ect\gradle\wrapper\gradle-wrapper.properties
+ect\scripts\build-windows.ps1
+ect\scripts\disable-telemetry.ps1
+ect\scripts\run-jar.bat
+ect\src\main\java\com\screenrecorder\ScreenRecorderApp.java
+ect\src\main\java\com\screenrecorder\audio\AudioBridgeClient.java
+ect\src\main\java\com\screenrecorder\audio\AudioDevice.java
+ect\src\main\java\com\screenrecorder\audio\DesktopOutput.java
+ect\src\main\java\com\screenrecorder\audio\DesktopOutputMatcher.java
+ect\src\main\java\com\screenrecorder\capture\AudioInput.java
+ect\src\main\java\com\screenrecorder\capture\CaptureTarget.java
+ect\src\main\java\com\screenrecorder\capture\FfmpegCommandBuilder.java
+ect\src\main\java\com\screenrecorder\capture\RecorderOptions.java
+ect\src\main\java\com\screenrecorder\capture\RecorderService.java
+ect\src\main\java\com\screenrecorder\capture\ScreenCoordinateMapper.java
+ect\src\main\java\com\screenrecorder\ui\RegionSelector.java
+ect\src\main\java\com\screenrecorder\util\AppPaths.java
+ect\src\main\resources\styles.css
+ect\src\test\java\com\screenrecorder\audio\DesktopOutputMatcherTest.java
+ect\src\test\java\com\screenrecorder\capture\FfmpegCommandBuilderTest.java
+ect\src\test\java\com\screenrecorder\capture\ScreenCoordinateMapperTest.java

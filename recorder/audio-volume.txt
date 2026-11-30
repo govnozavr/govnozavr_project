@@ -1,0 +1,42 @@
+﻿COMMAND: D:\Projects\ScreenRecorder\tools\ffmpeg.exe -hide_banner -nostats -i C:\Users\SnowLeopard\Videos\ScreenRecorder\Recording_20261130_170607.mp4 -t 90 -map 0:a:0 -vn -af volumedetect -f null NUL
+EXIT_CODE: 0
+--- STDOUT ---
+
+--- STDERR ---
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'C:\Users\SnowLeopard\Videos\ScreenRecorder\Recording_20261130_170607.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2mp41
+    encoder         : Lavf63.16.100
+  Duration: 00:00:21.05, start: 0.000000, bitrate: 3273 kb/s
+  Stream #0:0[0x1](und): Video: hevc (Main) (hev1 / 0x31766568), yuv420p(tv), 1032x810 [SAR 1:1 DAR 172:135], 3078 kb/s, 29.81 fps, 30 tbr, 90k tbn, start 0.021333 (default)
+    Metadata:
+      handler_name    : VideoHandler
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 191 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+[Parsed_volumedetect_0 @ 000001efe0fd0900] n_samples: 0
+Stream mapping:
+  Stream #0:1 -> #0:0 (aac (native) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'NUL':
+  Metadata:
+    encoder         : Lavf63.16.100
+  Stream #0:0(und): Audio: pcm_s16le, 48000 Hz, stereo, s16, 1536 kb/s (default)
+    Metadata:
+      encoder         : Lavc63.24.100 pcm_s16le
+      handler_name    : SoundHandler
+[Parsed_volumedetect_0 @ 000001efe103cfc0] n_samples: 2017280
+[Parsed_volumedetect_0 @ 000001efe103cfc0] mean_volume: -41.9 dB
+[Parsed_volumedetect_0 @ 000001efe103cfc0] max_volume: -22.2 dB
+[Parsed_volumedetect_0 @ 000001efe103cfc0] histogram_22db: 1
+[Parsed_volumedetect_0 @ 000001efe103cfc0] histogram_23db: 1
+[Parsed_volumedetect_0 @ 000001efe103cfc0] histogram_24db: 64
+[Parsed_volumedetect_0 @ 000001efe103cfc0] histogram_25db: 228
+[Parsed_volumedetect_0 @ 000001efe103cfc0] histogram_26db: 423
+[Parsed_volumedetect_0 @ 000001efe103cfc0] histogram_27db: 849
+[Parsed_volumedetect_0 @ 000001efe103cfc0] histogram_28db: 1658
+[out#0/null @ 000001efe0fcd840] video:0KiB audio:3940KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:00:21.01 bitrate=N/A speed=1.7e+03x elapsed=0:00:00.01    
+
